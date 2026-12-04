@@ -1,5 +1,7 @@
 # WeightLang
 
+WeightLang 是一门用 `.wgt` 文件定义神经网络架构的语言，提供原生 Rust 执行后端，以及可选用 PyTorch 后端的 Python SDK。
+
 当前源码的 Python SDK 默认创建 Rust/wgtime 执行的 `wgt.Model`，`wgt compile` 默认导出后端无关定义。PyTorch 需显式 backend="torch"；原始模块互操作使用 torch_api。见[模型对象](docs/python-model.md)。这些接口要求当前 checkout，不能仅根据已发布的 0.5.4 版本号推断支持。
 
 [English](README.md)

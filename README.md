@@ -1,5 +1,7 @@
 # WeightLang
 
+WeightLang is a language and toolchain for defining neural network architectures in `.wgt` files. It includes a native Rust execution backend and a Python SDK with a PyTorch option.
+
 The current source SDK defaults to native `wgt.Model` execution through wgtime; `wgt compile` exports `weightlang.wgt.v1`. Select `backend="torch"` explicitly, or use `torch_api` for a raw PyTorch module. See [Python model objects](docs/python-model.md). These APIs require this checkout, not just the previously published 0.5.4 package.
 
 [简体中文](README.zh-CN.md)
