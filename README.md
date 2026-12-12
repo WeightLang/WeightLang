@@ -1,5 +1,9 @@
 # WeightLang
 
+<!-- readmeter:views -->
+![README](https://github.com/LIghtJUNction/gh-readmeter/releases/download/portfolio-readmeters/repo-1443735208.gif)![README views (estimated)](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FLIghtJUNction%2Fgh-readmeter%2Freleases%2Fassets%2F872082240&query=%24.download_count&label=README%20%E6%9F%A5%E7%9C%8B%E6%AC%A1%E6%95%B0%EF%BC%88%E4%BC%B0%E7%AE%97%EF%BC%89&style=flat-square&labelColor=24292f&color=087f70)
+<!-- /readmeter:views -->
+
 WeightLang is a language and toolchain for defining neural network architectures in `.wgt` files. It includes a native Rust execution backend and a Python SDK with a PyTorch option.
 
 The current source SDK defaults to native `wgt.Model` execution through wgtime; `wgt compile` exports `weightlang.wgt.v1`. Select `backend="torch"` explicitly, or use `torch_api` for a raw PyTorch module. See [Python model objects](docs/python-model.md). These APIs require this checkout, not just the previously published 0.5.4 package.
