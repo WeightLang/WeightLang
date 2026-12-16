@@ -8,7 +8,7 @@ from torch.nn import functional as F
 from weightlang import ops
 from weightlang.program import ProgramExecutor
 from weightlang.runtime import build_module
-from test_native_parity import compare_forward, native, native_tools, source
+from .test_native_parity import compare_forward, native, native_tools, source
 
 
 def definition(padding=0):

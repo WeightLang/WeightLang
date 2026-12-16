@@ -3,7 +3,7 @@
 import pytest
 import torch
 from weightlang import torch_api as wgt
-from test_numeric_primitives import native, source
+from .test_numeric_primitives import native, source
 
 
 @pytest.mark.parametrize("dynamic", [False, True])

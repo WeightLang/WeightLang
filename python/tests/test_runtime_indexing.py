@@ -6,7 +6,7 @@ import torch
 
 from weightlang import ops
 from weightlang.program import ProgramExecutor
-from test_native_parity import compare_forward, native, native_tools, source
+from .test_native_parity import compare_forward, native, native_tools, source
 
 
 @pytest.mark.parametrize("body,declarations,width,output", [
